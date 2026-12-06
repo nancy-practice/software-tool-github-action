@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-// fix the bug
+// nancy's comment
 int add(int a, int b) {
     return a + b
 }
