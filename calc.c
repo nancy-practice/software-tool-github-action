@@ -4,7 +4,7 @@
 int add(int a, int b) {
     return a + b;
 }
-// kiwi's comment, nancy messes with it
+// kiwi's comment
 int sub(int a, int b) {
     return a - b;
 }
