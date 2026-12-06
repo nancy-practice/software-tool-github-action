@@ -1,7 +1,6 @@
 #include <stdio.h>
 
 // nancy's comment
-// nancy's comment for rebase
 int add(int a, int b) {
     return a + b;
 }
